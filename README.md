@@ -40,6 +40,28 @@ The PCB contains the four mechanical switch positions and the footprint for the 
 The schematic shows the connections between the four mechanical switches and the XIAO RP2040.
 
 ![Schematics](assects/schematics3.PNG)
+
+## Firmware Installation Guide
+
+Follow these steps to flash `firmware.cpp` onto your Seeed Studio XIAO RP2040:
+
+### 1. Set Up Arduino IDE
+1. Download and install the [Arduino IDE](https://www.arduino.cc/en/software).
+2. Go to **File > Preferences**, and paste this URL into *Additional Boards Manager URLs*:
+   `https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json`
+3. Open **Tools > Board > Boards Manager**, search for **Raspberry Pi Pico**, and click **Install**.
+
+### 2. Install Dependencies
+Go to **Tools > Manage Libraries** and install:
+* **FastLED** (by Daniel Garcia)
+* **Encoder** (by Paul Stoffregen)
+
+### 3. Flash the Firmware
+1. Connect your PulsePad to your computer via USB-C. *(Double-press the reset button on the XIAO RP2040 if it needs to enter bootloader mode).*
+2. Open `firmware.cpp` in the Arduino IDE (or rename the file extension to `.ino` if opening directly in Arduino).
+3. Select your board under **Tools > Board > Raspberry Pi Pico / RP2040 > Seeed XIAO RP2040**.
+4. Select the correct COM port and click **Upload**.
+
 # How It Works
 
 The XIAO RP2040 is responsible for reading the inputs from the four mechanical switches.
@@ -77,31 +99,30 @@ The following table contains the components required to build one PulsePad, alon
 
 ## Bill of Materials (BOM)
 
-
 ### Main BOM
-
 
 | **Item** | **Link** | **Quantity** | **Cost (USD)** | **Notes** |
 |---|---|---:|---:|---|
-| Seeed Studio XIAO RP2040 | [Robu.in](https://robu.in/product/seeed-studio-xiao-rp2040-v1-0/) | 2 | $13 | $6.5 each |
-| Mechanical switches | [Amazon.in](https://www.amazon.in/dp/B0HJYNT2W7) | 1 pack | $7 | Pack of 40 |
-| Gradient keycaps | [Amazon.in](https://www.amazon.in/dp/B0HGLWF4Q1) | 1 pack | $11 | 133-piece set |
-| Custom PCB | [JLCPCB](https://jlcpcb.com/) | 5 | $12.00 | PCB fabrication |
-| Enclosures | N/A | 5 | $0.00 | Self-printed |
-
+| Seeed Studio XIAO RP2040 | [Robu.in](https://robu.in/product/seeed-studio-xiao-rp2040-v1-0/) | 1 | $6.23 | $6.23 each (₹579) |
+| Cherry MX RGB Switches | [Meckeys](https://meckeys.com/shop/accessories/keyboard-accessories/key-switches/cherry-mx-rgb-switch/) | 4 | $1.51 | $0.38 each (₹35) |
+| 1u RGB Keycaps | [Meckeys](https://meckeys.com/category/accessories/keyboard-accessories/keycaps/) | 4 | $5.16 | $1.29 each (₹120) |
+| EC11 Rotary Encoder w/ Switch | [Robu.in](https://robu.in/product/hongyan-ec11h-7ce20p1zd20-rotary-encoder-with-push-button-switch-vertical-plug-in-5-pin/) | 1 | $0.62 | Vertical 5-pin, H20mm (₹58) |
+| WS2812B SMD5050 RGB LEDs | [Robu.in](https://robu.in/product/1-month-warranty-193/) | 4 | $0.34 | $0.086 each (₹8) |
+| 1µF 50V 0603 Capacitors | [Robu.in](https://robu.in/product/1uf-1000nf-50v-capacitor-0603-smd-package-pack-of-20/) | 4 | $0.03 | $0.0077 each (₹0.72) |
+| 330Ω 0603 Resistors | [Robu.in](https://robu.in/product/330-ohm-1-4w-0603-surface-mount-chip-resistor-pack-of-100/) | 1 | $0.003 | $0.0026 each (₹0.24) |
+| Custom PCB | [JLCPCB](https://jlcpcb.com/) | 1 | $12.00 | PCB fabrication |
+| 3D Printed Enclosure | [Robu.in](https://robu.in/services) | 1 | $2.04 | 3D printed (₹190) |
 
 ### Cost Summary
 
-
 | **Item** | **Cost (USD)** |
-|---|---:|     
-| XIAO RP2040 | $13 |
-| Mechanical switches | $7 |
-| Gradient keycaps | $11 |
+|---|---:|
+| XIAO RP2040 | $6.23 |
+| Mechanical switches | $1.51 |
+| 1u RGB keycaps | $5.16 |
+| EC11 rotary encoder | $0.62 |
+| WS2812B RGB LEDs | $0.34 |
+| Capacitors & resistors (0603) | $0.03 |
 | PCB fabrication | $12.00 |
-| Enclosures | $0.00 |
-| **Total** | **$43** |
-
-
-
-| **Total** | **$43** |
+| Enclosure | $2.04 |
+| **Total (Single Unit Build Cost)** | **$27.94** |
