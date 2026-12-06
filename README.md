@@ -19,27 +19,28 @@ The design uses the XIAO RP2040 as the main controller, with four mechanical swi
 
 This is the overall 3D model of PulsePad, showing how the PCB, switches, keycaps, and enclosure fit together.
 
-![2d-model](<assects/3d model1.PNG>)
+![3D model](https://github.com/user-attachments/assets/913311f5-1c7a-4a23-9f92-116b6e7109b0)
 
 # 3D Front View of PCB
 
-![3d-front](assects/front-3d-pcb3.PNG)
+![Front 3D PCB](assects/front-3d-pcb2.PNG)
 
 # 3D Back View of PCB
 
-![3d-back](assects/back-3dpcb3.PNG)
+![Back 3D PCB](https://github.com/user-attachments/assets/55e56140-c485-4525-98f2-16c6e7a1c03d)
 
 # PCB
 
 The PCB contains the four mechanical switch positions and the footprint for the XIAO RP2040. I designed the layout in KiCad and arranged the components to keep the board as compact as possible.
 
-![PCB](assects/front-pcb3.PNG)
+![PCB](assects/front-pcb2.PNG)
 
 # Schematics
 
 The schematic shows the connections between the four mechanical switches and the XIAO RP2040.
 
-![Schematics](assects/schematics3.PNG)
+![Schematics](https://github.com/user-attachments/assets/c4044104-b098-40e8-b052-fe3f63b9280d)
+
 # How It Works
 
 The XIAO RP2040 is responsible for reading the inputs from the four mechanical switches.
@@ -66,8 +67,9 @@ This project was designed using **KiCad EDA**. Thanks to the KiCad developers an
 
 ---
 
-## CAD
- onshape repo [link](https://cad.onshape.com/documents/c27fca1956db814686d8107e/w/b8e3b84c389a2b883bad2c54/e/6f462fcdd3312bd43a2d00b0?renderMode=0&uiState=6b1506c944d1816e24cfc91d)
+## License
+
+This project is open-source. Feel free to modify, manufacture, and adapt it for your own personal use!
 
 ---
 
@@ -105,3 +107,4 @@ The following table contains the components required to build one PulsePad, alon
 
 
 | **Total** | **$43** |
+
