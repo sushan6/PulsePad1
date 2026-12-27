@@ -25,7 +25,8 @@ This is the overall 3D model of PulsePad, showing how the PCB, switches, keycaps
 
 # 3D Front View of PCB
 
-![3d-front](assects/front-3d-pcb3.PNG)
+<img width="619" height="717" alt="Screenshot 2026-12-27 133037" src="https://github.com/user-attachments/assets/dce66626-8d7d-403c-88fe-895eee86cf67" />
+
 
 # 3D Back View of PCB
 
