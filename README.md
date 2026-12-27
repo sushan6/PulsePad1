@@ -19,7 +19,7 @@ The design uses the XIAO RP2040 as the main controller, with four mechanical swi
 
 This is the overall 3D model of PulsePad, showing how the PCB, switches, keycaps, and enclosure fit together.
 
-![2d-model](<assects/3d model1.PNG>)
+![2d-model](<assects/3d model 2.PNG>)
 
 # 3D Front View of PCB
 

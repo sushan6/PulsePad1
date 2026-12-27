@@ -395,16 +395,15 @@
 			(uuid "6afe4f88-8e82-4575-9ce1-601b98515f25")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
-			(hide yes)
+		(model "C:/Users/Dishi/Downloads/cherry-mx-1.snapshot.3/asm_mx_asm_PLATE.stp"
 			(offset
-				(xyz -0.5 -1.75 0)
+				(xyz -2.5 -4.75 5.5)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz -180 -0 90)
 			)
 		)
 		(model "C:/Users/Sushan/Downloads/MX1A-11NN--3DModel-STEP-510211.STEP"
@@ -2225,15 +2224,15 @@
 			(uuid "883b5e8c-f6cc-4e80-9552-aadab839861c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "C:/Users/Dishi/Downloads/cherry-mx-1.snapshot.3/asm_mx_asm_PLATE.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2 -4.75 6)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -180 -0 90)
 			)
 		)
 		(model "C:/Users/Sushan/Downloads/MX1A-11NN--3DModel-STEP-510211.STEP"
@@ -2933,15 +2932,15 @@
 			(uuid "bc08b18e-bb4b-4992-8816-5a88e9f0826e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Rotary_Encoder.3dshapes/RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm.step"
+		(model "C:/Users/Dishi/Downloads/switch-encoder.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 7.5 -2.5 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 90)
 			)
 		)
 	)
@@ -3428,7 +3427,7 @@
 			(uuid "d98152b1-32fd-48cc-8f72-371c5e200154")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/Sushan/Downloads/102010428--3DModel-STEP-269445.STEP"
+		(model "C:/Users/Dishi/Downloads/102010428--3DModel-STEP-269445.STEP"
 			(offset
 				(xyz 9 10.5 0)
 			)
@@ -3952,15 +3951,15 @@
 			(uuid "eb692aa7-bf91-47f7-8125-3d22df73ee38")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "C:/Users/Dishi/Downloads/cherry-mx-1.snapshot.3/asm_mx_asm_PLATE.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -2.5 -4.5 6)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -180 -0 90)
 			)
 		)
 		(model "C:/Users/Sushan/Downloads/MX1A-11NN--3DModel-STEP-510211.STEP"
@@ -4573,7 +4572,8 @@
 			(uuid "06bfd67e-2578-454a-a3de-2447661f76ef")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_Keyboard.3dshapes/SW_Cherry_MX_1.00u_PCB.step"
+		(model "C:/Users/Dishi/Downloads/cherry-mx-1.snapshot.3/asm_mx_asm_PLATE.stp"
+			(hide yes)
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4584,15 +4584,15 @@
 				(xyz 0 0 0)
 			)
 		)
-		(model "C:/Users/Sushan/Downloads/MX1A-11NN--3DModel-STEP-510211.STEP"
+		(model "C:/Users/Dishi/Downloads/cherry-mx-1.snapshot.3/asm_mx_asm_PCB.stp"
 			(offset
-				(xyz -2.5 -5 0)
+				(xyz -2.5 -5 6)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 -0)
+				(xyz -180 -0 90)
 			)
 		)
 	)
